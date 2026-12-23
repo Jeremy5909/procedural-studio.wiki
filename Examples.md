@@ -129,7 +129,7 @@ A line from two equations, slowly turning.
 
 The camera picture grows into maze-like patterns. Movement stirs them up.
 
-**How it works.** A Feedback Zone blurs and then sharpens the picture five times per frame. Doing that over and over makes stripes and spots of an even size, much like the markings on some animals. The Movement node adds new camera picture only where something is moving.
+**How it works.** A Feedback Zone blurs and then sharpens the picture on every frame. Doing that over and over makes stripes and spots of an even size, much like the markings on some animals. The Movement node adds new camera picture only where something is moving.
 
 The picture above uses a Noise Texture where the Camera normally is.
 
