@@ -38,7 +38,7 @@ Type in the box on the node. It takes more than one line.
 | Name | Carries | |
 |---|---|---|
 | Color | Color | The words in their color, on black. |
-| Fac | Number | 1 on the letters, 0 around them. Useful as a mask. |
+| Factor | Number | 1 on the letters, 0 around them. Useful as a mask. |
 
 **Inputs and settings**
 
@@ -64,7 +64,7 @@ A circle, ring, polygon or star.
 
 | Name | Carries | |
 |---|---|---|
-| Fac | Number | 1 inside the shape, 0 outside. |
+| Factor | Number | 1 inside the shape, 0 outside. |
 | Distance | Number | How far each pixel is from the edge. Negative inside. Use it for glows and outlines. |
 
 **Inputs and settings**
@@ -116,7 +116,7 @@ For a circle, set X to `cos(T) × 0.3 + 0.5` and Y to `sin(T) × 0.3 + 0.5`. Unt
 
 | Name | Carries | |
 |---|---|---|
-| Fac | Number | 1 on the curve, 0 elsewhere. |
+| Factor | Number | 1 on the curve, 0 elsewhere. |
 | Distance | Number | How far each pixel is from the curve. Negative on the line or inside the filled shape. |
 | T | Number | The value of T at the nearest place on the curve, for coloring along it. |
 
@@ -143,7 +143,7 @@ A smooth gradient across the image.
 | Name | Carries | |
 |---|---|---|
 | Color | Color | The gradient as a grey picture. |
-| Fac | Number | The same gradient as a number from 0 to 1. |
+| Factor | Number | The same gradient as a number from 0 to 1. |
 
 **Inputs and settings**
 
@@ -164,7 +164,7 @@ Cloudy fractal noise.
 | Name | Carries | |
 |---|---|---|
 | Color | Color | Colored noise, different in red, green and blue. |
-| Fac | Number | Grey noise from 0 to 1. |
+| Factor | Number | Grey noise from 0 to 1. |
 
 **Inputs and settings**
 
@@ -208,7 +208,7 @@ Alternating squares of two colors.
 | Name | Carries | |
 |---|---|---|
 | Color | Color | The two-color pattern. |
-| Fac | Number | 0 on Color 1 and 1 on Color 2. |
+| Factor | Number | 0 on Color 1 and 1 on Color 2. |
 
 **Inputs and settings**
 
@@ -235,7 +235,7 @@ The colors move slowly by themselves. Open the group to change the Color Ramp or
 | Name | Carries | |
 |---|---|---|
 | Color | Color | The colored fractal. |
-| Fac | Number | How long each point took to escape, from 0 to 1. Points inside the set never do and give 1. |
+| Factor | Number | How long each point took to escape, from 0 to 1. Points inside the set never do and give 1. |
 
 **Inputs and settings**
 
@@ -246,7 +246,7 @@ The colors move slowly by themselves. Open the group to change the Color Ramp or
 | Size | Number, wireable | -10 to 10 | 3 | How much of the fractal is shown. Lower it to zoom in. |
 | Iterations | Whole number, wireable | 1 to 256 | 80 | How many times the formula runs. More shows finer detail near the edge. |
 
-**Inside the group:** a Repeat Zone that runs the formula with plain Math nodes, then a Color Ramp.
+**Inside the group:** a Repeat Zone that runs the formula, and a small group that turns the count into colors.
 
 ---
 

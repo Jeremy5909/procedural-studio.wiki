@@ -54,7 +54,7 @@ A [Feedback Zone](https://github.com/Jeremy5909/procedural-studio/wiki/Utilities
 | Name | Carries | |
 |---|---|---|
 | Color | Color | The finished picture. |
-| Fac | Number | Its brightness. |
+| Factor | Number | Its brightness. |
 
 **Inputs and settings**
 

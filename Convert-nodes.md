@@ -22,7 +22,7 @@ The picture covers 40 Hz to 16 kHz, with every octave taking the same height. Th
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Signal | Sound input | | | The sound to draw. |
+| Audio | Sound input | | | The sound to draw. |
 | Length | Number, wireable | 0.5 s to 10 s | 4 s | How many seconds the picture covers. |
 
 **Used in:** [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram)

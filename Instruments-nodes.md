@@ -64,7 +64,7 @@ Wire the Frequency and Gate of a Keyboard into it to play chords.
 | Soundboard | Number, wireable | 0 to 1 | 0.75 | How much of the wooden soundboard you hear. |
 | Room | Number, wireable | 0 to 1 | 0.12 | How much of the room you hear. |
 
-**Inside the group:** a [String](#string) hit by a hammer, a knock made from Noise, and two Reverbs for the soundboard and the room.
+**Inside the group:** a [String](#string) hit by a hammer, a knock made from a short burst of Noise, and two Reverbs for the soundboard and the room.
 
 **Used in:** [Talking Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#talking-piano), [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano)
 
@@ -97,7 +97,7 @@ Each note is played on the string it would be on in standard tuning, E A D G B E
 | Let ring | Number, wireable | 0 to 1 | 0 | Above 0.5, notes keep ringing after Gate turns off. |
 | Pick click | Number, wireable | 0 to 1 | 0.15 | Loudness of the click of the pick. |
 
-**Inside the group:** a [String](#string) that is plucked, a short click, and two Reverbs for the body and the room.
+**Inside the group:** a [String](#string) that is plucked, a click made from a short burst of Noise, and two Reverbs for the body and the room.
 
 ---
 

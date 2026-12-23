@@ -2,7 +2,7 @@ Changing, splitting and building colors. To mix or blend two colors, use [Math](
 
 [All nodes](https://github.com/Jeremy5909/procedural-studio/wiki/All-nodes) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples)
 
-[Hue / Saturation / Value](#hue--saturation--value) · [Invert Color](#invert-color) · [Color Ramp](#color-ramp) · [Separate Color](#separate-color) · [Combine Color](#combine-color)
+[Hue / Saturation / Value](#hue--saturation--value) · [Color Ramp](#color-ramp) · [Separate Color](#separate-color) · [Combine Color](#combine-color)
 
 ## Hue / Saturation / Value
 
@@ -28,27 +28,6 @@ Shifts hue and changes saturation and brightness.
 
 **Inside the group:** Separate Color and Combine Color with Math in between.
 
-## Invert Color
-
-<img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/invert-color.png" width="468" alt="The Invert Color node">
-
-Flips colors to their opposite.
-
-**Outputs**
-
-| Name | Carries | |
-|---|---|---|
-| Color | Color | The flipped color. |
-
-**Inputs and settings**
-
-| Name | Type | Range | Default | |
-|---|---|---|---|---|
-| Factor | Number, wireable | -10 to 10 | 1 | 0 leaves the color alone and 1 flips it fully. |
-| Color | Color, wireable |  | `#ffffff` | The color or picture to flip. |
-
-**Inside the group:** white minus the color, blended by Factor.
-
 ## Color Ramp
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/color-ramp.png" width="508" alt="The Color Ramp node">
@@ -71,14 +50,14 @@ Position and the color next to it belong to the picked stop. With a marker selec
 
 | Name | Carries | |
 |---|---|---|
-| Color | Color | The color at Fac. |
+| Color | Color | The color at Factor. |
 
 **Inputs and settings**
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
 | Interpolation | Menu |  | Linear | How colors blend between stops. **Linear** is even, **Ease** is smoother near each stop and **Constant** makes hard steps. |
-| Fac | Number, wireable | 0 to 1 | 0.5 | Where to look on the gradient, from 0 at the left to 1 at the right. |
+| Factor | Number, wireable | 0 to 1 | 0.5 | Where to look on the gradient, from 0 at the left to 1 at the right. |
 
 **Used in:** [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion), [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm)
 

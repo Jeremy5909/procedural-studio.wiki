@@ -8,7 +8,7 @@ Waves, noise, timing and nodes that remember or follow a value over time.
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/oscillator.png" width="232" alt="The Oscillator node">
 
-A repeating wave at audio rate: sine, square, saw or triangle.
+A repeating wave, from very slow to high pitched: sine, square, saw or triangle.
 
 It also works in pictures and as a slow control. At low frequencies its output is a number that swings between -1 and 1. Give it several frequencies in one wire and it plays them all.
 
@@ -202,6 +202,8 @@ Keeps its input as it was, either while Gate is on or until Gate turns on again.
 
 It works on numbers, colors, pictures and sound. A held sound keeps ringing with the same pitches and loudness, like a frozen moment. A held picture stays still.
 
+Several values in one wire, such as a chord, are each held on their own. Gate can carry several as well, and then each value has its own gate.
+
 **Outputs**
 
 | Name | Carries | |
@@ -218,7 +220,7 @@ It works on numbers, colors, pictures and sound. A held sound keeps ringing with
 
 **Inside the group:** a Feedback Zone with two switches. With a sound wired in, the inside changes to a node that sustains sound.
 
-**Used in:** [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram)
+**Used in:** [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram)
 
 ## Random
 
@@ -242,6 +244,8 @@ A new random number Rate times a second, between Min and Max.
 | Glide | Number, wireable | 0 to 2 | 0 | Time to slide to each new number, in seconds. 0 jumps. |
 
 **Inside the group:** Noise, read Rate times a second and scaled to Min and Max.
+
+**Used in:** [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music)
 
 ---
 

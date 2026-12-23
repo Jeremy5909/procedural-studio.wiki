@@ -31,7 +31,7 @@ Shapes a sound: lowpass, highpass, bandpass, notch and more.
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Input | Sound input | | | The sound to filter. |
+| Audio | Sound input | | | The sound to filter. |
 | Type | Menu |  | Lowpass | See the table above. |
 | Cutoff | Number, wireable | 20 Hz to 20,000 Hz | 1,000 Hz | The pitch the filter works around. |
 | Resonance | Number, wireable | 0.1 to 30 | 0.707 | How sharp it is. High values ring at Cutoff. Hidden for the shelves. |
@@ -57,7 +57,7 @@ It plays the sound once, late, with nothing else mixed in. For repeats that fade
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Input | Sound input | | | The sound to delay. |
+| Audio | Sound input | | | The sound to delay. |
 | Time | Number, wireable | 0 s to 5 s | 0.3 s | How late it plays. |
 
 ## Echo
@@ -101,7 +101,7 @@ Room and hall ambience.
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Input | Sound input | | | The sound to put in a space. |
+| Audio | Sound input | | | The sound to put in a space. |
 | Type | Menu |  | Room | **Room** is a normal space. **Soundboard** is the wooden board of a piano and **Guitar** is the body of a guitar. Both make strings sound like instruments. |
 | Size | Number | 0.1 s to 8 s | 2.5 s | How long it rings. |
 | Mix | Number, wireable | 0% to 100% | 30% | 0% is only the original and 100% is only the reverb. |
@@ -137,7 +137,7 @@ Soft clip, hard clip, wavefold or tube saturation.
 | Mix | Number, wireable | 0 to 1 | 1 | 0 is only the original and 1 is only the distorted sound. |
 | Level | Number, wireable | 0 to 1.5 | 0.8 | Loudness at the end. |
 
-**Inside the group:** a chain of Math nodes for each type, with a Menu Switch.
+**Inside the group:** a small group for each type, with a Menu Switch to pick one.
 
 ## Panner
 
@@ -155,7 +155,7 @@ Places a sound left or right.
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Input | Sound input | | | The sound to place. |
+| Audio | Sound input | | | The sound to place. |
 | Pan | Number, wireable | -1 to 1 | 0 | -1 is left, 0 is the middle and 1 is right. |
 
 ---

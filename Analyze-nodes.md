@@ -37,7 +37,7 @@ Made for the Camera, and it works on any moving picture.
 
 | Name | Carries | |
 |---|---|---|
-| Fac | Number | 1 where the picture is changing, 0 where it is still. |
+| Factor | Number | 1 where the picture is changing, 0 where it is still. |
 
 **Inputs and settings**
 
@@ -61,7 +61,7 @@ White where a picture is close to a color, fading to black as it gets further fr
 
 | Name | Carries | |
 |---|---|---|
-| Fac | Number | 1 where the picture has the target color, fading to 0. |
+| Factor | Number | 1 where the picture has the target color, fading to 0. |
 
 **Inputs and settings**
 
@@ -94,10 +94,10 @@ Put Movement or Color Match in front of it to follow something in the camera pic
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Fac | Number, wireable | 0 to 1 | 0 | The picture to search. Bright counts and black does not. |
+| Factor | Number, wireable | 0 to 1 | 0 | The picture to search. Bright counts and black does not. |
 | Smallest | Number, wireable | 0 to 0.5 | 0.002 | How much has to be bright before it counts as found. |
 
-**Inside the group:** a Sample set to Average, some Math, and a Feedback Zone that remembers the last position.
+**Inside the group:** a Sample set to Average, some Math, and a small group that keeps the last position when nothing is found.
 
 **Used in:** [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
 

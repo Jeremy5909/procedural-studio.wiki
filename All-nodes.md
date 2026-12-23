@@ -1,4 +1,4 @@
-All 80 entries of the add menu, in the same order. Each link has a picture and explains every socket and setting.
+All 79 entries of the add menu, in the same order. Each link has a picture and explains every socket and setting.
 
 [Documentation](https://github.com/Jeremy5909/procedural-studio/wiki) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples)
 
@@ -9,7 +9,7 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 - **Inside the group** appears on nodes that are built from other nodes. Double-click one in the app to open it.
 - Positions in a picture go from 0 to 1. X starts at the left and Y at the bottom.
 - A gate is a number that is on above 0.5 and off below.
-- A mask is a picture used for its brightness, and Fac is the usual name for one.
+- A mask is a picture used for its brightness, and Factor is the usual name for one.
 
 ## [Input](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes)
 
@@ -30,7 +30,7 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 
 | Node | What it does |
 |---|---|
-| [Oscillator](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#oscillator) | A repeating wave at audio rate: sine, square, saw or triangle. |
+| [Oscillator](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#oscillator) | A repeating wave, from very slow to high pitched: sine, square, saw or triangle. |
 | [Noise](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#noise) | A random signal: white, pink or brown. |
 | [LFO](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#lfo) | A slow repeating wave. |
 | [Envelope](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#envelope) | Rises when Gate turns on, settles to Sustain, and falls when Gate turns off. |
@@ -60,7 +60,6 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 | Node | What it does |
 |---|---|
 | [Hue / Saturation / Value](https://github.com/Jeremy5909/procedural-studio/wiki/Color-nodes#hue--saturation--value) | Shifts hue and changes saturation and brightness. |
-| [Invert Color](https://github.com/Jeremy5909/procedural-studio/wiki/Color-nodes#invert-color) | Flips colors to their opposite. |
 | [Color Ramp](https://github.com/Jeremy5909/procedural-studio/wiki/Color-nodes#color-ramp) | Maps a number from 0 to 1 onto a gradient of any number of colors. |
 | [Separate Color](https://github.com/Jeremy5909/procedural-studio/wiki/Color-nodes#separate-color) | Splits a color into Red, Green and Blue, or Hue, Saturation and Value. |
 | [Combine Color](https://github.com/Jeremy5909/procedural-studio/wiki/Color-nodes#combine-color) | Builds a color from Red, Green and Blue, or Hue, Saturation and Value. |
@@ -154,7 +153,7 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 | [Image Output](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#image-output) | Shows an image. |
 | [Speakers](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#speakers) | Plays a signal through your speakers. |
 | [Number](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#number) | Shows the live value wired into it, with a short history, and passes it on. |
-| [Oscilloscope](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#oscilloscope) | Shows a signal as a waveform. |
+| [Oscilloscope](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#oscilloscope) | Shows a sound as a waveform, or as a spectrum of its pitches. |
 
 ## Custom
 

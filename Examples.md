@@ -46,13 +46,13 @@ Those notes go through a Keyboard, which only shows them, to an ordinary Piano. 
 
 Music that writes itself, with a glow in the color of each note.
 
-**How it works.** The Count from a Clock goes through a few Math nodes that turn it into a scrambled number between 0 and 1, a different one for every step. Quantize turns that number into a note of a pentatonic scale. An Envelope started by the Clock shapes each note, and a low Oscillator holds a drone underneath.
+**How it works.** Random gives a stream of numbers between 0 and 1, and Hold picks a new one on every step of the Clock. Quantize turns that number into a note of a pentatonic scale. An Envelope started by the Clock shapes each note, and a low Oscillator holds a drone underneath.
 
 **Things to try**
 
 - Change Scale and Root on Quantize.
 - Change BPM on the Clock.
-- Change the 12.99 in the first Math for a different tune.
+- Bring Min and Max on Random closer together to stay on fewer notes.
 
 ## Spectrogram
 

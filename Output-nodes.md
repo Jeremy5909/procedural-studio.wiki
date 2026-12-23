@@ -64,7 +64,7 @@ Handy for finding out what a wire carries.
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/oscilloscope.png" width="252" alt="The Oscilloscope node">
 
-Shows a signal as a waveform.
+Shows a sound as a waveform, or as a spectrum of its pitches.
 
 **Outputs**
 
@@ -76,7 +76,7 @@ Shows a signal as a waveform.
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Input | Sound input | | | The sound to show. |
+| Audio | Sound input | | | The sound to show. |
 | View | Menu |  | Waveform | **Waveform** shows the shape of the sound and **Spectrum** shows how loud each pitch is. |
 
 **Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth)
