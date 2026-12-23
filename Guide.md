@@ -66,7 +66,7 @@ The buttons at the bottom right show the shortcuts, undo, redo, and add a node. 
 | Projects folder… | Picks where project files go |
 | Save group to Custom | Adds the selected group to the add menu |
 | Tidy | Lays the nodes out neatly |
-| Reset time | Starts time, loops and particles again |
+| Reset | Starts time, loops and particles again |
 | Examples | Opens one of the built-in patches in place of yours |
 
 ## Adding nodes
@@ -105,7 +105,7 @@ There are quicker ways for some cases:
 
 **Duplicate** with **Shift D**. The copy sticks to the mouse until you click. Escape cancels.
 
-**Tidy** with **L**. It lays out the selected nodes, or all of them if none are selected, so that nothing overlaps and wires run left to right.
+**Tidy** with **L**. It lays out the selected nodes, or all of them if none are selected, so that nothing overlaps and wires run left to right. Nodes stay in the frame they are in.
 
 ## Settings
 
@@ -261,6 +261,8 @@ A group is a node with other nodes inside. Many nodes in the add menu are groups
 
 A menu can be a socket as well. Drag from Group Input to a menu inside, and the menu appears on the outside of the group.
 
+For parts you want to see without opening anything, put a [Frame](https://github.com/Jeremy5909/procedural-studio/wiki/Utilities-nodes#frame) around the nodes. The built-in groups do the same: a part that is used once is a frame, and a part that is used several times is a group.
+
 **Keep a group for later** by selecting it and choosing **Save group to Custom** in the main menu. It appears under Custom in the add menu, in every project in that browser. Saving again under the same name replaces it. Press **×** in the list to remove it. Copies already in a patch are not affected.
 
 ## Seeing and hearing the result
@@ -338,7 +340,7 @@ Press **?** at the bottom right to see these in the app.
 | Action | Shortcut |
 |---|---|
 | Pause or play | Space |
-| Reset time | R |
+| Reset | R |
 | Piano keys, once the Keyboard node is clicked | A to K and the row above. L, P, ; and ' go higher |
 | Piano octave down, up | Z, X |
 

@@ -1,11 +1,11 @@
 Open the menu at the top right and choose **Examples** to load one. It takes the place of your current patch, and **⌘ Z** brings yours back.
 
-Every example is made from the same nodes you have in the add menu. A few have small groups of their own, and those can be opened as well.
+Every example is made from the same nodes you have in the add menu. Frames show what the parts are for. A few examples have groups of their own, and those can be opened as well.
 
 [Documentation](https://github.com/Jeremy5909/procedural-studio/wiki) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [All nodes](https://github.com/Jeremy5909/procedural-studio/wiki/All-nodes)
 
 - **Sound:** [Keyboard Synth](#keyboard-synth) · [Talking Piano](#talking-piano) · [Generative Music](#generative-music) · [Spectrogram](#spectrogram) · [Wobbly Piano](#wobbly-piano)
-- **Images:** [Marble](#marble) · [Julia Morph](#julia-morph) · [Lissajous Curve](#lissajous-curve) · [Reaction Diffusion](#reaction-diffusion) · [Motion Paint](#motion-paint)
+- **Images:** [Marble](#marble) · [Julia Morph](#julia-morph) · [Lissajous Curve](#lissajous-curve) · [Reaction Diffusion](#reaction-diffusion) · [Motion Paint](#motion-paint) · [Black Hole](#black-hole) · [Falling Pendulum](#falling-pendulum) · [Ink](#ink)
 - **Particles:** [Touch the Words](#touch-the-words) · [Swarm](#swarm) · [Cloth](#cloth) · [Eel](#eel)
 
 ## Keyboard Synth
@@ -101,12 +101,12 @@ Stripes that flow like marble.
 
 A Julia fractal that keeps changing shape.
 
-**How it works.** The formula is z² + C. A Repeat Zone runs it 110 times for each pixel, with the squaring done in a small group called Square + C, and counts how long the pixel stays inside a limit. The count becomes the color. Time moves C around a circle, which changes the shape.
+**How it works.** The formula is z² + C. A Repeat Zone runs it 110 times for each pixel, with the squaring done in a frame called Square + C, and counts how long the pixel stays inside a limit. The count becomes the color. Time moves C around a circle, which changes the shape.
 
 **Things to try**
 
-- Change Radius on C.
-- Lower Size on Zoom to look closer.
+- Change Radius in the frame called C.
+- Lower Size in the Zoom frame to look closer.
 - Lower Iterations to see the shape appear step by step.
 
 ## Lissajous Curve
@@ -154,6 +154,50 @@ The picture above shows the patch before the camera is started.
 - Change the color added in the Feedback Zone.
 - Swap Movement for Color Match to paint with a colored object.
 - Put a Quantize before the Oscillator to stay in a scale.
+
+## Black Hole
+
+![The Black Hole example](https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/examples/black-hole.jpg)
+
+Light bends around a black hole with a ring of glowing gas.
+
+**How it works.** Each pixel follows a ray of light backward from the camera. A Repeat Zone moves the ray 70 steps, and at each step gravity turns it a little. It remembers the first two places where the ray goes through the disk of gas. After the zone, the sky is drawn in the direction the ray ended up going, and the gas goes on top. A wide Blur adds the glow.
+
+The yellow wires carry positions in 3D: red is X, green is Y and blue is Z.
+
+**Things to try**
+
+- Change Height on the Camera to look from higher up or from the edge.
+- Change Distance on the Camera to get closer.
+- Raise Milky Way on Night Sky.
+
+## Falling Pendulum
+
+![The Falling Pendulum example](https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/examples/falling-pendulum.jpg)
+
+Four arms are stacked straight up. They tip over and swing, and the tip traces a glowing line. Hold the mouse button to pull the tip.
+
+**How it works.** Gravity pulls each joint down in small steps. After every step, Keep the Length moves the joints until each arm has its own length again. That is enough to make the whole stack swing like a real one. A Feedback Zone keeps the line and fades it slowly. A new round starts every 60 seconds.
+
+**Things to try**
+
+- Press **R** to stack the arms again.
+- Change Gravity on Falling Stack.
+- Pick other colors on the Color Ramp.
+
+## Ink
+
+![The Ink example](https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/examples/ink.jpg)
+
+Ink that drifts and curls like a real liquid. Hold the mouse button and drag to pull it around.
+
+**How it works.** A Feedback Zone keeps two pictures: the ink, and how fast each spot is turning. Two Warps set to Around move both of them along with the swirls. The Color Ramp comes after the zone, so its bands stay sharp. An Emboss makes the ink look wet.
+
+**Things to try**
+
+- Pick another preset on the Color Ramp.
+- Change Size on Drag to grab more or less ink.
+- Change Depth and Shine on Emboss.
 
 ## Touch the Words
 
@@ -207,6 +251,6 @@ A springy body swims after the mouse. Hold the button to make it dart.
 
 **Things to try**
 
-- Change Waves in Travelling Wave.
+- In the Travelling Wave frame, change the 9 on the first Multiply to get more or fewer waves.
 - Raise Count for a longer body.
 - Lower Sideways only and see what happens to the swimming.

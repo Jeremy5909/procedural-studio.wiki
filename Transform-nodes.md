@@ -39,9 +39,17 @@ On a spectrogram, Offset Y changes the pitch and Offset X moves the sound in tim
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/warp.png" width="468" alt="The Warp node">
 
-Moves parts of its input by a second input: sideways in a picture, in time in a sound.
+Moves parts of its input by a second input. A picture moves by color, toward bright parts or around them; a sound moves in time.
 
-In a picture, the red of Warp by moves pixels sideways and the green moves them up and down. Middle grey moves nothing. In a sound, Warp by moves the sound in time. Slow waves bend the pitch like a worn tape and fast waves add new tones.
+In a picture, Direction decides which way things move:
+
+| Direction | What happens |
+|---|---|
+| By color | The red of Warp by moves pixels sideways and the green moves them up and down. Middle grey moves nothing. |
+| Uphill | The picture moves toward the bright parts of Warp by. |
+| Around | The picture turns around the bright parts of Warp by, which makes swirls. |
+
+In a sound, Warp by moves the sound in time. Slow waves bend the pitch like a worn tape and fast waves add new tones.
 
 **Outputs**
 
@@ -55,11 +63,12 @@ In a picture, the red of Warp by moves pixels sideways and the green moves them 
 |---|---|---|---|---|
 | Input | Color, wireable |  | `#ffffff` | What to warp. |
 | Warp by | Color, wireable |  | `#808080` | What moves it. A Noise Texture or an Oscillator works well. |
+| Direction | Menu |  | By color | Which way a picture moves. See the table above. |
 | Amount | Number, wireable | 0 to 1 | 0.2 | How far it moves. 0 changes nothing. |
 
-**Inside the group:** for a picture, Coordinates pushed by Separate Color and read with a Sample. For a sound, the inside changes to a Delay whose time keeps moving.
+**Inside the group:** for a picture, Coordinates pushed the chosen way and read with a Sample. For a sound, the inside changes to a Delay whose time keeps moving.
 
-**Used in:** [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano)
+**Used in:** [Ink](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#ink), [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano)
 
 ## Sample
 
@@ -150,6 +159,34 @@ Folds an image into mirrored slices around the center.
 
 **Inside the group:** Coordinates turned into an angle and a distance, folded, and turned back.
 
+## Emboss
+
+<img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/emboss.png" width="468" alt="The Emboss node">
+
+Lights a picture as if it had bumps. Without a Height, its own brightness is the height.
+
+Wire something else into Height, such as a Noise Texture, to give the picture bumps of another shape.
+
+**Outputs**
+
+| Name | Carries | |
+|---|---|---|
+| Color | Color | The lit picture. |
+
+**Inputs and settings**
+
+| Name | Type | Range | Default | |
+|---|---|---|---|---|
+| Color | Color, wireable |  | `#808080` | The picture to light. |
+| Height | Number, wireable |  |  | How high each spot is. Without a wire, the brightness of Color. |
+| Direction | Number, wireable | -360° to 360° | 135° | Where the light comes from. 0° is the right and 90° is the top. |
+| Depth | Number, wireable | 0 to 1 | 0.1 | How strong the bumps are. |
+| Shine | Number, wireable | 0 to 2 | 0.2 | How bright the highlights are. |
+
+**Inside the group:** a Change over Picture finds the slopes, and Math works out how much each one faces the light.
+
+**Used in:** [Ink](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#ink)
+
 ## Blur
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/blur.png" width="468" alt="The Blur node">
@@ -173,7 +210,7 @@ On a spectrogram, Size X makes notes run together and Size Y blurs their pitch.
 | Size Y | Number, wireable | 0 to 0.2 | 0.02 | How far it blurs up and down. |
 | Color | Color, wireable |  | `#ffffff` | The picture to blur. |
 
-**Used in:** [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion)
+**Used in:** [Black Hole](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#black-hole), [Ink](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#ink), [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion)
 
 ## Sharpen
 

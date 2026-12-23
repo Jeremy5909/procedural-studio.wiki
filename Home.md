@@ -8,7 +8,7 @@ Procedural Studio is a node editor for sound and images that runs in the browser
 |---|---|
 | [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) | Every feature of the app: the canvas, wires, loops, groups, saving and shortcuts |
 | [All nodes](https://github.com/Jeremy5909/procedural-studio/wiki/All-nodes) | Every node with a picture, and what each socket and setting does |
-| [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples) | The 14 built-in examples, how they work and things to try |
+| [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples) | The 17 built-in examples, how they work and things to try |
 
 New to the app? Start with [Your first patch](https://github.com/Jeremy5909/procedural-studio/wiki/Guide#your-first-patch).
 

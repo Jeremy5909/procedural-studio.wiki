@@ -17,6 +17,7 @@ One node for all arithmetic. It works on numbers, on sound and on colors, and Ty
 | Add, Subtract, Multiply, Divide | Arithmetic on A and B |
 | Mix | A at Factor 0, B at Factor 1 |
 | Power | A to the power of B |
+| Distance | √(A² + B²), how far the point A, B is from 0 |
 | Minimum, Maximum | The smaller or larger of the two |
 | Modulo | What is left after dividing A by B |
 | Less than, Greater than | 1 if true, 0 if not |
@@ -48,9 +49,10 @@ One node for all arithmetic. It works on numbers, on sound and on colors, and Ty
 | Operation | Menu |  | Add | What to do. See the table above. |
 | A | Number, wireable | -10 to 10 | 0.5 | The first value. |
 | B | Number, wireable | -10 to 10 | 0.5 | The second value. Hidden for operations that only use A. |
+| C, D and so on | Number, wireable |  |  | More values to add. Shown for Add: drop a wire on the dashed socket to get the next one. |
 | Factor | Number, wireable | 0% to 100% | 100% | How much of the result to use. Shown for Mix, the blend modes and most color operations. |
 
-**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Julia Morph](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#julia-morph), [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion), [Lissajous Curve](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#lissajous-curve), [Touch the Words](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#touch-the-words), [Cloth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#cloth), [Eel](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#eel), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
+**Used in:** [Black Hole](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#black-hole), [Falling Pendulum](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#falling-pendulum), [Ink](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#ink), [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Julia Morph](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#julia-morph), [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion), [Lissajous Curve](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#lissajous-curve), [Touch the Words](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#touch-the-words), [Cloth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#cloth), [Eel](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#eel), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
 
 ## Map Range
 

@@ -176,23 +176,27 @@ It works on numbers and on colors or whole pictures. A picture run through Smoot
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/change.png" width="232" alt="The Change node">
 
-How fast its input is changing, per second.
+How fast its input is changing, per second or across a picture.
 
-It works on numbers and colors. A value that is standing still gives 0.
+Over **Time**, it works on numbers and colors, and a value that is standing still gives 0. Over **Picture**, it finds edges: Rate is high where the brightness changes quickly from one spot to the next, and 0 where it is even.
 
 **Outputs**
 
 | Name | Carries | |
 |---|---|---|
-| Rate | Number | The change per second. Negative when the value is falling. |
+| Rate | Number | Over Time, the change per second, negative when the value is falling. Over Picture, how steep the brightness is. |
+| X | Number | How much it gets brighter to the right. Shown for Picture. |
+| Y | Number | How much it gets brighter upward. Shown for Picture. |
 
 **Inputs and settings**
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
 | Value | Number, wireable | -10 to 10 | 0 | What to measure. |
+| Over | Menu |  | Time | **Time** or **Picture**. |
+| Distance | Number, wireable | 0.0005 to 0.1 | 0.004 | How far apart the compared spots are. Shown for Picture. |
 
-**Inside the group:** a Feedback Zone that remembers the last value, and a division by the time since then.
+**Inside the group:** a Feedback Zone that remembers the last value, and a division by the time since then. For Picture, a frame called Slope compares the spots on each side.
 
 ## Hold
 

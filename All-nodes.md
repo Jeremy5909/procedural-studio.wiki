@@ -1,4 +1,4 @@
-All 79 entries of the add menu, in the same order. Each link has a picture and explains every socket and setting.
+All 80 entries of the add menu, in the same order. Each link has a picture and explains every socket and setting.
 
 [Documentation](https://github.com/Jeremy5909/procedural-studio/wiki) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples)
 
@@ -37,7 +37,7 @@ All 79 entries of the add menu, in the same order. Each link has a picture and e
 | [Clock](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#clock) | Pulses at a tempo: a gate on every step, the phase through the step and a running step count. |
 | [Count](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#count) | How many times its gate has turned on. Reset sets it back to 0. |
 | [Smooth](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#smooth) | Follows its input gradually over a set time. |
-| [Change](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#change) | How fast its input is changing, per second. |
+| [Change](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#change) | How fast its input is changing, per second or across a picture. |
 | [Hold](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#hold) | Keeps its input as it was, either while Gate is on or until Gate turns on again. |
 | [Random](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes#random) | A new random number Rate times a second, between Min and Max. |
 
@@ -138,11 +138,12 @@ All 79 entries of the add menu, in the same order. Each link has a picture and e
 | Node | What it does |
 |---|---|
 | [Transform](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#transform) | Moves, rotates and stretches an image. |
-| [Warp](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#warp) | Moves parts of its input by a second input: sideways in a picture, in time in a sound. |
+| [Warp](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#warp) | Moves parts of its input by a second input. A picture moves by color, toward bright parts or around them; a sound moves in time. |
 | [Sample](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#sample) | Its Color input at one point (X, Y), or averaged over the whole image. |
 | [Tile](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#tile) | Repeats an image in a grid. |
 | [Mirror](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#mirror) | Mirrors an image left-right and/or top-bottom. |
 | [Kaleidoscope](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#kaleidoscope) | Folds an image into mirrored slices around the center. |
+| [Emboss](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#emboss) | Lights a picture as if it had bumps. Without a Height, its own brightness is the height. |
 | [Blur](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#blur) | Softens a color by averaging it with its surroundings, with Gaussian or even (Box) weighting. |
 | [Sharpen](https://github.com/Jeremy5909/procedural-studio/wiki/Transform-nodes#sharpen) | Brings out edges and fine detail in a color by pushing it away from its blurred surroundings. |
 
