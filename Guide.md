@@ -161,10 +161,33 @@ A socket that carries several values is a **diamond**. One that carries a single
 
 **Click a diamond** to turn it into a circle, which passes on only the newest value. Click it again to get them all back. If a circle can become a diamond, a faint one shows when you point at it.
 
-Several values start in two places:
+An input that is a circle takes the values one at a time. An input that is a diamond takes them all together, like Speakers.
 
+Several values can come from:
+
+- **Number**, with an extra input for each value.
+- **Several wires in one input.** Drop a second wire on it and both count.
 - **Keyboard**, with up to 10 held keys, or up to 31 notes wired in.
 - **Repeat End**, once you click one of its outputs. You then get the result of every pass, up to 31.
+- **Random**, once you click its output. It becomes a hollow diamond, and every wire from it carries its own number.
+- **Web Request**, with a list of numbers.
+
+**To take them apart**, wire them into a [Number](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#number) and click the values you want. Each one gets its own output. [Index Switch](https://github.com/Jeremy5909/procedural-studio/wiki/Utilities-nodes#index-switch) picks one by its number.
+
+### Several pictures
+
+![Three numbers in one wire turned into three noise pictures, each one blurred](https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/pictures.jpg)
+
+A diamond in a setting of a picture node makes one picture for each value. The nodes after it work on every picture, and Image Output shows them in a grid.
+
+| Put this | Into this | You get |
+|---|---|---|
+| 1, 2 and 3 | W of Noise Texture | Three noise pictures |
+| Those three | Blur | Three blurred pictures |
+| Those three | A of Math as a diamond, Add | One picture with all three added up |
+| Those three | Index Switch, Index 1 | The second picture |
+
+Feedback Zones, Particles and Spectrogram to Sound use only the newest picture. Every picture is extra work for the graphics card.
 
 Some nodes mix the values before they start, because they should hear a chord as one sound: Speakers, Reverb, Echo, Distortion, Level, Oscilloscope and Sound to Spectrogram.
 
@@ -271,7 +294,7 @@ For parts you want to see without opening anything, put a [Frame](https://github
 
 - [Speakers](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#speakers) plays sound.
 - [Image Output](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#image-output) shows a picture, in the node or behind the whole patch.
-- [Number](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#number) shows a value and its recent history.
+- [Number](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#number) shows a value and its recent history.
 - [Oscilloscope](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#oscilloscope) shows the shape or the pitches of a sound.
 
 ## Playing, pausing and resetting
@@ -358,7 +381,7 @@ Press **?** at the bottom right to see these in the app.
 |---|---|
 | Particles | 50,000 dots |
 | Repeat Zone | 256 passes, or 31 with a diamond output |
-| Notes in one wire | 31 |
+| Values in one wire | 31 |
 | Curve Zone | 512 points |
 | Steps per frame in a Feedback Zone | 32 |
 | Pictures from a file | Cropped to 768 × 768 |

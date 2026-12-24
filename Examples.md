@@ -4,7 +4,7 @@ Every example is made from the same nodes you have in the add menu. Frames show 
 
 [Documentation](https://github.com/Jeremy5909/procedural-studio/wiki) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [All nodes](https://github.com/Jeremy5909/procedural-studio/wiki/All-nodes)
 
-- **Sound:** [Keyboard Synth](#keyboard-synth) · [Talking Piano](#talking-piano) · [Generative Music](#generative-music) · [Spectrogram](#spectrogram) · [Wobbly Piano](#wobbly-piano)
+- **Sound:** [Keyboard Synth](#keyboard-synth) · [Talking Piano](#talking-piano) · [Generative Music](#generative-music) · [Drifting Chord](#drifting-chord) · [Spectrogram](#spectrogram) · [Wobbly Piano](#wobbly-piano)
 - **Images:** [Marble](#marble) · [Julia Morph](#julia-morph) · [Lissajous Curve](#lissajous-curve) · [Reaction Diffusion](#reaction-diffusion) · [Motion Paint](#motion-paint) · [Black Hole](#black-hole) · [Falling Pendulum](#falling-pendulum) · [Ink](#ink)
 - **Particles:** [Touch the Words](#touch-the-words) · [Swarm](#swarm) · [Cloth](#cloth) · [Eel](#eel)
 
@@ -46,13 +46,29 @@ Those notes go through a Keyboard, which only shows them, to an ordinary Piano. 
 
 Music that writes itself, with a glow in the color of each note.
 
-**How it works.** Random gives a stream of numbers between 0 and 1, and Hold picks a new one on every step of the Clock. Quantize turns that number into a note of a pentatonic scale. An Envelope started by the Clock shapes each note, and a low Oscillator holds a drone underneath.
+**How it works.** Three wires run from Random to Quantize. The output of Random is a hollow diamond, so each wire carries its own number, and Quantize turns them into three notes of a pentatonic scale. One Oscillator plays all three. Math with Minimum cuts the tops off the wave, which makes it a little rougher, and a low Oscillator holds a drone underneath.
+
+The same three notes make three pictures. Low notes put their glow on the left and high ones on the right, and the note sets the color. The last Math adds the three pictures into one.
 
 **Things to try**
 
+- Pull another wire from Random to Quantize for a chord of four.
 - Change Scale and Root on Quantize.
-- Change BPM on the Clock.
+- Change Rate on Random.
 - Bring Min and Max on Random closer together to stay on fewer notes.
+
+## Drifting Chord
+
+![The Drifting Chord example](https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/examples/drifting-chord.jpg)
+
+Three pitches play as a chord, and every note swells on its own.
+
+**How it works.** One Number holds three pitches and sends them out in one wire. A slow Oscillator adds a little vibrato to all of them, and one Oscillator plays the chord. Another Number takes the chord apart, and each note gets its own slow swell before Speakers mixes them.
+
+**Things to try**
+
+- Press **+** on Three pitches to add a note. To hear it swell too, click it in Each note and wire it up like the others.
+- Change the slow Frequencies on the right.
 
 ## Spectrogram
 

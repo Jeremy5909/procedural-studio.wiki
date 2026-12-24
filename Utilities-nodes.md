@@ -107,7 +107,7 @@ Drop a wire on the dashed socket to add an input. Double-click an input to renam
 
 Passes through the input numbered Index.
 
-The inputs are numbered from 0. Press **+** on the node to add another and **×** to remove one. It works on numbers, sound and colors.
+The inputs are numbered from 0. Press **+** on the node to add another and **×** to remove one. It works on numbers, sound and pictures. A diamond wired in is opened up: three values take the numbers 0, 1 and 2.
 
 **Outputs**
 

@@ -2,29 +2,35 @@ Things that come from you or from outside: numbers you set, time, the mouse, key
 
 [All nodes](https://github.com/Jeremy5909/procedural-studio/wiki/All-nodes) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples)
 
-[Value](#value) · [Color](#color) · [Time](#time) · [Mouse](#mouse) · [Keyboard](#keyboard) · [Coordinates](#coordinates) · [Camera](#camera) · [Microphone](#microphone) · [Motion](#motion) · [Sound File](#sound-file)
+[Number](#number) · [Color](#color) · [Time](#time) · [Mouse](#mouse) · [Keyboard](#keyboard) · [Coordinates](#coordinates) · [Camera](#camera) · [Microphone](#microphone) · [Motion](#motion) · [Sound File](#sound-file) · [Web Request](#web-request)
 
-## Value
+## Number
 
-<img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/value.png" width="232" alt="The Value node">
+<img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/number.png" width="464" alt="Two Number nodes. One holds three typed numbers, the other shows them and has an output for two of them">
 
-A constant number.
+A number to set. Extra inputs put several numbers together in a diamond. With something wired in, it shows every value and a short history. Click a value to give it its own output.
 
-Wire one Value into several nodes to change them all at once. You can also type math into it, such as `pi/2`, `2(1+3)` or `sqrt2`.
+Press **+** to add an input and **×** to remove one. With 1, 2 and 3 typed in, Value is a diamond carrying all three. See [several values in one wire](https://github.com/Jeremy5909/procedural-studio/wiki/Guide#several-values-in-one-wire).
+
+You can also type math into it, such as `pi/2`, `2(1+3)` or `sqrt2`.
+
+With a wire in, every value is listed in its own color. Click one to give it an output, and click again to take the output away.
 
 **Outputs**
 
 | Name | Carries | |
 |---|---|---|
-| Value | Number | The number. |
+| Value | Number | The number, or all of them as a diamond. |
+| 0, 1, 2 and so on | Number | One value on its own. Shown for the values you clicked. |
 
 **Inputs and settings**
 
 | Name | Type | Range | Default | |
 |---|---|---|---|---|
-| Value | Number | -10 to 10 | 0.5 | The number to send out. |
+| Value, or 0, 1, 2 and so on | Number, wireable | -10 to 10 | 0 | The numbers to send out or show. A picture shows the value in its middle. |
+| Decimals | Whole number | 0 to 6 | 3 | Digits after the decimal point. Shown when something is wired in. |
 
-**Used in:** [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm)
+**Used in:** [Drifting Chord](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#drifting-chord), [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm)
 
 ## Color
 
@@ -212,6 +218,37 @@ Press **Open sound**, or drop a sound file on the canvas. Any format your browse
 | Play | Menu |  | Repeat | **Repeat** loops while Gate is on. **Once** plays from the start to the end each time Gate turns on. |
 
 **Used in:** [Talking Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#talking-piano)
+
+## Web Request
+
+<img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/web-request.png" width="292" alt="The Web Request node">
+
+Downloads a picture, a sound or data from a web address.
+
+Paste an address and press Enter. The node changes to fit what came back:
+
+- A **picture** works like Image Texture.
+- A **sound** works like Sound File.
+- **Data** in JSON or CSV shows a list of the numbers in it. Click one to give it an output. A list of numbers comes out as a diamond, with up to 31 values.
+
+Some sites only let their own pages read them, and then the download fails. A project saves the address, so the data is downloaded again when you open it.
+
+**Outputs**
+
+| Name | Carries | |
+|---|---|---|
+| Color, Alpha | Color, Number | The picture and how solid it is. Shown for a picture. |
+| Signal | Sound | The sound. Shown for a sound. |
+| The names you clicked | Number | Shown for data. |
+
+**Inputs and settings**
+
+| Name | Type | Range | Default | |
+|---|---|---|---|---|
+| Every | Number, wireable | 0 to 3,600 | 0 | Downloads again after this many seconds. 0 downloads once. |
+| Fetch | Number, wireable | 0 to 1 | 0 | Downloads again whenever it turns on. |
+
+A sound also has Gate, Speed and Play, and a picture has Extension, as on [Sound File](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#sound-file) and [Image Texture](https://github.com/Jeremy5909/procedural-studio/wiki/Texture-nodes#image-texture).
 
 ---
 

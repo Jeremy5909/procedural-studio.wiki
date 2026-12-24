@@ -47,12 +47,21 @@ One node for all arithmetic. It works on numbers, on sound and on colors, and Ty
 |---|---|---|---|---|
 | Type | Menu |  | Value | **Value** or **Color**. Hidden until a color is involved. |
 | Operation | Menu |  | Add | What to do. See the table above. |
-| A | Number, wireable | -10 to 10 | 0.5 | The first value. |
+| A | Number, wireable | -10 to 10 | 0.5 | The first value. Several wires in A are worked into one result, see below. |
 | B | Number, wireable | -10 to 10 | 0.5 | The second value. Hidden for operations that only use A. |
-| C, D and so on | Number, wireable |  |  | More values to add. Shown for Add: drop a wire on the dashed socket to get the next one. |
 | Factor | Number, wireable | 0% to 100% | 100% | How much of the result to use. Shown for Mix, the blend modes and most color operations. |
 
-**Used in:** [Black Hole](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#black-hole), [Falling Pendulum](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#falling-pendulum), [Ink](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#ink), [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Julia Morph](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#julia-morph), [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion), [Lissajous Curve](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#lissajous-curve), [Touch the Words](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#touch-the-words), [Cloth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#cloth), [Eel](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#eel), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
+**Several values in A.** For Add, Subtract, Multiply, Minimum and Maximum, A can be a circle or a diamond. Click it to switch. With 3, 5 and 8 in A:
+
+| A | Operation | B | Result |
+|---|---|---|---|
+| Diamond | Add | Hidden | 16 |
+| Diamond | Multiply | Hidden | 120 |
+| Circle | Add | 10 | 13, 15 and 18 |
+
+Dropping a second wire on A makes it a diamond. This works for numbers, sounds and pictures.
+
+**Used in:** [Black Hole](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#black-hole), [Falling Pendulum](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#falling-pendulum), [Ink](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#ink), [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Drifting Chord](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#drifting-chord), [Julia Morph](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#julia-morph), [Marble](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#marble), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Reaction Diffusion](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#reaction-diffusion), [Lissajous Curve](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#lissajous-curve), [Touch the Words](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#touch-the-words), [Cloth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#cloth), [Eel](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#eel), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
 
 ## Map Range
 
@@ -80,7 +89,7 @@ Use it to fit one thing to another, such as turning a mouse position from 0 to 1
 
 **Inside the group:** six Math nodes.
 
-**Used in:** [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm), [Eel](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#eel)
+**Used in:** [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm), [Eel](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#eel)
 
 ## Quantize
 

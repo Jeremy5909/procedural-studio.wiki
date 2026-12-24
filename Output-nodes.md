@@ -2,7 +2,7 @@ Hearing and seeing the result.
 
 [All nodes](https://github.com/Jeremy5909/procedural-studio/wiki/All-nodes) · [Guide](https://github.com/Jeremy5909/procedural-studio/wiki/Guide) · [Examples](https://github.com/Jeremy5909/procedural-studio/wiki/Examples)
 
-[Image Output](#image-output) · [Speakers](#speakers) · [Number](#number) · [Oscilloscope](#oscilloscope)
+[Image Output](#image-output) · [Speakers](#speakers) · [Oscilloscope](#oscilloscope)
 
 ## Image Output
 
@@ -10,7 +10,7 @@ Hearing and seeing the result.
 
 Shows an image.
 
-**Show as background** fills the window with the picture, behind the nodes. Only one can be the background at a time. Make the node bigger to see the picture more clearly.
+**Show as background** fills the window with the picture, behind the nodes. Only one can be the background at a time. Make the node bigger to see the picture more clearly. Several pictures in one wire are shown side by side in a grid.
 
 **Inputs and settings**
 
@@ -35,30 +35,7 @@ Several Speakers play together. A limiter keeps the total from getting too loud.
 | Audio | Sound input | | | The sound to play. Several values in one wire are mixed. |
 | Volume | Number, wireable | 0% to 100% | 50% | How loud it is. |
 
-**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Talking Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#talking-piano), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
-
-## Number
-
-<img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/number.png" width="232" alt="The Number node">
-
-Shows the live value wired into it, with a short history, and passes it on.
-
-Handy for finding out what a wire carries.
-
-**Outputs**
-
-| Name | Carries | |
-|---|---|---|
-| Value | Number | The same number, passed on. |
-
-**Inputs and settings**
-
-| Name | Type | Range | Default | |
-|---|---|---|---|---|
-| Value | Number, wireable | -10 to 10 | 0 | The number to show. A picture shows the value in its middle. |
-| Decimals | Whole number | 0 to 6 | 3 | Digits after the decimal point. |
-
-**Used in:** [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm)
+**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Talking Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#talking-piano), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Drifting Chord](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#drifting-chord), [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
 
 ## Oscilloscope
 

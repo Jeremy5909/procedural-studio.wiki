@@ -15,7 +15,7 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 
 | Node | What it does |
 |---|---|
-| [Value](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#value) | A constant number. |
+| [Number](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#number) | Sets a number, puts several together, or shows what a wire carries. |
 | [Color](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#color) | A constant color from a picker. |
 | [Time](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#time) | Seconds since start. |
 | [Mouse](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#mouse) | Where the pointer is on screen, from 0 to 1, and whether a button is held. |
@@ -25,6 +25,7 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 | [Microphone](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#microphone) | The live sound from the microphone. |
 | [Motion](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#motion) | How the device is tilted, and how hard it is shaken. |
 | [Sound File](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#sound-file) | A sound loaded from a file. It plays while Gate is on, or with Once, one time through whenever Gate turns on. |
+| [Web Request](https://github.com/Jeremy5909/procedural-studio/wiki/Input-nodes#web-request) | Downloads a picture, a sound or data from a web address. |
 
 ## [Signal](https://github.com/Jeremy5909/procedural-studio/wiki/Signal-nodes)
 
@@ -153,7 +154,6 @@ All 80 entries of the add menu, in the same order. Each link has a picture and e
 |---|---|
 | [Image Output](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#image-output) | Shows an image. |
 | [Speakers](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#speakers) | Plays a signal through your speakers. |
-| [Number](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#number) | Shows the live value wired into it, with a short history, and passes it on. |
 | [Oscilloscope](https://github.com/Jeremy5909/procedural-studio/wiki/Output-nodes#oscilloscope) | Shows a sound as a waveform, or as a spectrum of its pitches. |
 
 ## Custom

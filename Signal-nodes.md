@@ -28,7 +28,7 @@ It also works in pictures and as a slow control. At low frequencies its output i
 | Detune | Number, wireable | -1,200 ct to 1,200 ct | 0 ct | A small pitch change in cents. 100 cents is one semitone. |
 | FM amount | Number, wireable | 0 Hz to 5,000 Hz | 200 Hz | How far FM in moves the frequency. Shown only while something is wired into FM in. |
 
-**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
+**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Drifting Chord](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#drifting-chord), [Wobbly Piano](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#wobbly-piano), [Motion Paint](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#motion-paint)
 
 ## Noise
 
@@ -98,7 +98,7 @@ Multiply a sound by an Envelope to give it a start and an end. It shapes anythin
 | Sustain | Number, wireable | 0% to 100% | 60% | The level it stays at while Gate is on. |
 | Release | Number, wireable | 0.001 s to 10 s | 0.4 s | Time to fade to 0 after Gate turns off. |
 
-**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm)
+**Used in:** [Keyboard Synth](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#keyboard-synth), [Swarm](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#swarm)
 
 ## Clock
 
@@ -123,8 +123,6 @@ Pulses at a tempo: a gate on every step, the phase through the step and a runnin
 | Gate length | Number, wireable | 0 to 1 | 0.5 | The part of each step that Gate stays on. 0.5 is half. |
 
 **Inside the group:** Time multiplied up to steps, then split into its whole part (Count) and its fraction (Phase).
-
-**Used in:** [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music)
 
 ## Count
 
@@ -224,13 +222,21 @@ Several values in one wire, such as a chord, are each held on their own. Gate ca
 
 **Inside the group:** a Feedback Zone with two switches. With a sound wired in, the inside changes to a node that sustains sound.
 
-**Used in:** [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music), [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram)
+**Used in:** [Spectrogram](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#spectrogram)
 
 ## Random
 
 <img src="https://raw.githubusercontent.com/wiki/Jeremy5909/procedural-studio/images/nodes/random.png" width="232" alt="The Random node">
 
-A new random number Rate times a second, between Min and Max.
+A new random number Rate times a second, between Min and Max. Click its output to give every wire its own number.
+
+As a circle, every wire from it carries the same number. Click the output and it becomes a hollow diamond that never fills up: each wire gets a number of its own.
+
+| Wires from Random | Circle | Hollow diamond |
+|---|---|---|
+| One to X, one to Y | The same number in both | A different number in each |
+| Three into Frequency of an Oscillator | One note | Three random notes |
+| One into B of Math, with a chord in A | The same number added to every note | A different number for every note |
 
 **Outputs**
 
@@ -246,8 +252,6 @@ A new random number Rate times a second, between Min and Max.
 | Min | Number, wireable | -1,000 to 1,000 | 0 | The lowest number it can give. |
 | Max | Number, wireable | -1,000 to 1,000 | 1 | The highest number it can give. |
 | Glide | Number, wireable | 0 to 2 | 0 | Time to slide to each new number, in seconds. 0 jumps. |
-
-**Inside the group:** Noise, read Rate times a second and scaled to Min and Max.
 
 **Used in:** [Generative Music](https://github.com/Jeremy5909/procedural-studio/wiki/Examples#generative-music)
 
